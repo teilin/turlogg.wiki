@@ -1,0 +1,1 @@
+* [ST_AsGeoJSON: Geometry Outputs]()http://postgis.net/docs/manual-dev/ST_AsGeoJSON.html
